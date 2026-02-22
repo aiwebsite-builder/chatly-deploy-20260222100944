@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for subtle background patterns or effects */
+.bg-grid-pattern {
+  background-image: linear-gradient(to right, #e2e8f0 1px, transparent 1px),
+    linear-gradient(to bottom, #e2e8f0 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom glow effect */
+.glow-effect {
+  position: relative;
+}
+
+.glow-effect::before {
+  content: "";
+  position: absolute;
+  inset: -10px; /* Adjust spread */
+  background: radial-gradient(circle at center, rgba(14, 165, 233, 0.2) 0%, transparent 70%); /* Ocean blue glow */
+  border-radius: inherit;
+  filter: blur(40px); /* Soften the glow */
+  opacity: 0.7;
+  z-index: -1;
+}
+
+/* Custom card shadow for depth */
+.card-shadow {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
+}
